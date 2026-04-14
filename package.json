@@ -1,0 +1,21 @@
+{
+  "name": "sf-metro-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SF Metro 时空运力调度驾驶舱前端原型，基于 React、Vite 与 Recharts。",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.10"
+  }
+}
